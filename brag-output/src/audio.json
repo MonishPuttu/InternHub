@@ -1,0 +1,192 @@
+{
+ "duration": 21,
+ "bpm": 96,
+ "root": 52,
+ "progression": [
+  [
+   0,
+   4,
+   7,
+   11
+  ],
+  [
+   -3,
+   0,
+   4,
+   7
+  ],
+  [
+   -7,
+   -3,
+   0,
+   4
+  ],
+  [
+   -5,
+   -1,
+   2,
+   7
+  ]
+ ],
+ "style": {
+  "arp_div": 2,
+  "bass_pattern": [
+   0,
+   2,
+   2.5
+  ],
+  "snare_gain": 0.6,
+  "arp_order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   3,
+   2,
+   1
+  ]
+ },
+ "sections": [
+  [
+   0,
+   0.45,
+   false
+  ],
+  [
+   3.3,
+   0.9,
+   true
+  ],
+  [
+   6.5,
+   0.75,
+   true
+  ],
+  [
+   18.3,
+   0.55,
+   false
+  ]
+ ],
+ "hits": [
+  {
+   "t": 0.3,
+   "type": "whoosh",
+   "len": 0.5,
+   "gain": 0.7
+  },
+  {
+   "t": 1.1,
+   "type": "pop",
+   "note": 4
+  },
+  {
+   "t": 1.65,
+   "type": "pop",
+   "note": 7
+  },
+  {
+   "t": 2.2,
+   "type": "chime",
+   "notes": [
+    0,
+    4,
+    7,
+    12
+   ],
+   "gain": 1.1
+  },
+  {
+   "t": 3.3,
+   "type": "riser",
+   "len": 0.8,
+   "gain": 0.7
+  },
+  {
+   "t": 3.35,
+   "type": "impact",
+   "gain": 0.8
+  },
+  {
+   "t": 6.5,
+   "type": "whoosh",
+   "len": 0.6
+  },
+  {
+   "t": 8.7,
+   "type": "click"
+  },
+  {
+   "t": 8.78,
+   "type": "pop",
+   "note": 12,
+   "gain": 0.9
+  },
+  {
+   "t": 10.3,
+   "type": "whoosh",
+   "len": 0.6
+  },
+  {
+   "t": 11.45,
+   "type": "click"
+  },
+  {
+   "t": 12.1,
+   "type": "type",
+   "len": 0.4,
+   "rate": 14
+  },
+  {
+   "t": 13.15,
+   "type": "click"
+  },
+  {
+   "t": 13.22,
+   "type": "chime",
+   "notes": [
+    7,
+    12
+   ],
+   "gain": 0.7
+  },
+  {
+   "t": 14.5,
+   "type": "whoosh",
+   "len": 0.6
+  },
+  {
+   "t": 16.35,
+   "type": "click"
+  },
+  {
+   "t": 16.42,
+   "type": "chime",
+   "notes": [
+    4,
+    7,
+    12
+   ],
+   "gain": 0.9
+  },
+  {
+   "t": 18.3,
+   "type": "whoosh",
+   "len": 0.7
+  },
+  {
+   "t": 18.45,
+   "type": "chime",
+   "notes": [
+    0,
+    4,
+    7,
+    11,
+    12
+   ],
+   "gain": 1.1
+  }
+ ],
+ "fade_out": 1.6
+}

@@ -16,7 +16,7 @@ _A comprehensive platform to streamline internship and placement processes for s
 <p align="center">
   <a href="brag-output/brag.mp4"><img src="brag-output/brag.gif" alt="InternHub launch video" width="100%"></a>
   <br>
-  <sub>▶ <a href="brag-output/brag.mp4"><b>Watch the full launch video with voice-over</b></a> (41s, sound on)</sub>
+  <sub>▶ <a href="brag-output/brag.mp4"><b>Watch the 36-second project video (architecture, decisions, stack)</b></a> (36s)</sub>
 </p>
 <!-- brag:end -->
 

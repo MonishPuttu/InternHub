@@ -27,14 +27,22 @@
 ## Sound
 E major, 96 bpm, restrained pad and pluck; status-step pops rising in pitch, chime on "Offer Approved", impact on the reveal, clicks + soft chimes on each action.
 
-## Voice-over version (42s)
-The final `brag.mp4` is the extended cut with narration. Voice: Kokoro TTS (`af_heart`), generated locally. Each scene's timeline was stretched to fit its line (entrances and transitions keep their original speed; only the hold in the middle of each scene slows down), the soundtrack was re-timed to match, and the music ducks under the voice. Some spellings below are written for the voice, e.g. "Ani-Talk", "R-x Check".
+## Recruiter cut (36 s, no narration)
+The current `brag.mp4` is aimed at recruiters and hiring managers: the product story above, then an engineering segment and a "Built by" end card. No voice-over.
 
-| # | Time | Narration |
-|---|------|-----------|
-| 1 | 0.0–3.3s | From apply, to offer. |
-| 2 | 3.3–10.7s | Intern Hub brings campus placements into one platform, for students, recruiters, and the college placement cell. |
-| 3 | 10.7–19.3s | Students browse approved opportunities, save the ones they like, apply in a single click, and track the status of every application. |
-| 4 | 19.3–28.2s | Recruiters review applicants with their branch and CGPA, manage the shortlist, and send offer letters, without a single spreadsheet. |
-| 5 | 28.2–35.5s | And the placement cell approves job posts, tracks every student, and sees placement analytics in one dashboard. |
-| 6 | 35.5–41.6s | Intern Hub. Every placement, one hub. Try the live demo today. |
+| Time | Segment |
+|------|---------|
+| 0–18.3 s | Product cut (scenes above) |
+| 18.3–29.9 s | **Under the hood**: architecture (Next.js + MUI → Express REST API / Socket.IO → Better Auth / Role middleware / Nodemailer → Drizzle ORM / PostgreSQL) → **Why it's built this way** (3 decisions) → **Stack & results** |
+| 29.9–32.3 s | Product outro |
+| 32.3–end | **Built by Monish Puttu**: Software engineer · full-stack, AI & ML systems · this project shows Role-based access control, Data modelling, Full-stack JavaScript, Integration testing · github.com/monishputtu · monishputtu.com |
+
+Engineering decisions shown:
+1. **Authorisation on the server** — Three roles share one application lifecycle; middleware decides who can see or change it, not hidden buttons.
+2. **Model the lifecycle first** — Applied → Interviewed → Offer → Hired lives in Postgres with typed Drizzle queries; dashboards are views on it.
+3. **Test what hurts students** — Jest integration tests run auth and offer flows against a Dockerised test database.
+
+Stack: Next.js, Material UI, Express, Drizzle ORM, PostgreSQL, Better Auth, Socket.IO, Nodemailer, Jest, Docker
+Metrics: 3 (user roles on one pipeline); 7 (application statuses tracked)
+
+Sources for re-rendering are in `brag-output/src/` (composition, `tech.config.js`, `audio.json`); rebuild with the `project-showcase` skill's `recruiter_cut.py`.
